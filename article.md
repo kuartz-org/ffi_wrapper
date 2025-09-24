@@ -109,7 +109,7 @@ c:0035 p:---- s:0215 e:000214 CFUNC  :IedConnection_destroy
 
 ### etc.
 
-- Protocole de connexion
+- Protocole d'authentification
 - Serveur accessible uniquement depuis la machine de production (VPN)
 
 
