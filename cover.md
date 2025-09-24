@@ -1,5 +1,5 @@
-![logo](images/kuartz.png)
+![logo](images/c_rails.png)<!-- .element: height="300" -->
 
-## Title
+## Ruby FFI
 
-Description
+Intégrer une librairie C dans un projet Rails
